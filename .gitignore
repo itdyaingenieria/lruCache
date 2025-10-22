@@ -1,0 +1,47 @@
+# Composer
+/vendor/
+/composer.lock
+
+# PHPUnit
+/.phpunit.result.cache
+
+# PHPStorm
+.idea/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+/tmp/
+
+# Environment files
+.env
+.env.local
+
+# Coverage reports
+coverage/
+
+# Generated files
+/.idea/
+
+# Windows specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Node (if any)
+node_modules/
+
+# Lock files
+npm-debug.log
+package-lock.json
+yarn.lock
+
+# Misc
+.php_cs.cache
+

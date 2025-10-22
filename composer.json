@@ -1,0 +1,18 @@
+{
+  "name": "diego/lru-cache",
+  "description": "Implementación profesional de un cache LRU (Least Recently Used) en PHP",
+  "autoload": {
+    "psr-4": {
+      "Application\\": "application/",
+      "Domain\\": "domain/",
+      "Infrastructure\\": "infrastructure/"
+    }
+  },
+  "require": {},
+  "require-dev": {
+    "phpunit/phpunit": "^11.0"
+  },
+  "scripts": {
+    "test": "phpunit"
+  }
+}
